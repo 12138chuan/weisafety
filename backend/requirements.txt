@@ -1,0 +1,8 @@
+﻿# 胃安 · 在线问诊服务（Python 后端）
+# 只用 Python 标准库（http.server / sqlite3 / ssl / zipfile），不需要 pip 安装任何东西。
+#
+# 如果你确实想用 FastAPI 版本，可以把 backend/fastapi_main.py（未提供）加上依赖：
+#   fastapi
+#   uvicorn[standard]
+#
+# 当前版本：无第三方依赖，Python 3.10+ 即可。
